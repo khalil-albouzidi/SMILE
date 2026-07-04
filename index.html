@@ -3,20 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <title>Smile</title>
 </head>
 <body>
-    <div class="conatiner">
+    <div class="container">
         <header>
             <div class="logo-text">
                 <h1>Smile</h1>
             </div>
-            <nav>
+            
+            <!-- Burger Menu Button -->
+            <button class="burger-menu" id="burgerMenu" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="navMenu">
                 <ul>
-                    <li><a href="">contact</a></li>
-                    <li><a href="">about us</a></li>
-                    <li><a href="">FAQ</a></li>
+                    <li><a href="#contact">contact</a></li>
+                    <li><a href="#aboutUs">about us</a></li>
+                    <li><a href="#FAQ">FAQ</a></li>
                 </ul>
             </nav>
         </header>
@@ -41,12 +50,60 @@
 
         <div class="comment-section">
             <form id="commentForm">
-                <textarea name="" id="comment" placeholder="tell us what are u thinking"></textarea>
-                <input type="submit" value="Send" id="btn">
+                <h3>Tell us what are u thinking</h3>
+                <div class="text">
+                    <textarea id="comment" placeholder="Write your comment here..."></textarea>
+                    <input type="submit" value="Send" id="btn-comment">
+                </div>
             </form>
 
             <div class="comments"></div>
         </div>
+
+        <footer>
+            <div class="box" id="contact">
+                <h2>Contact Us</h2>
+                <ul class="contact-icons">
+                    <li>
+                        <a href="https://www.instagram.com/khalilalbouzidi/" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i> <span>Instagram</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.facebook.com/khalil.bouzidi.1000" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i> <span>Facebook</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/khalil-albouzidi" target="_blank" aria-label="GitHub">
+                            <i class="fab fa-github"></i> <span>GitHub</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:khalilalbouzidi10@gmail.com" aria-label="Email">
+                            <i class="fas fa-envelope"></i> <span>khalilalbouzidi10@gmail.com</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="box" id="aboutUs">
+                <h2>About Us</h2>
+                <p>Welcome to Smile! Our goal is simple: to bring a little extra light to your day, one joke at a time. We believe a quick laugh has the power to shift perspectives and brighten environments.</p>
+            </div>
+            
+            <div class="box" id="FAQ">
+                <h2>FAQ</h2>
+                <div class="faq-item">
+                    <h3>How often are jokes updated?</h3>
+                    <p>Every time you hit the "New One" button, a clean bite-sized joke is waiting for you!</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I submit my own jokes?</h3>
+                    <p>Feel free to leave your thoughts, joke ideas, or feedback down in our comment section.</p>
+                </div>
+            </div>
+        </footer>
     </div>
     <script src="script.js"></script>
 </body>

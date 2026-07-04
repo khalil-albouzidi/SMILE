@@ -4,13 +4,29 @@ const JokeUrl = 'https://official-joke-api.appspot.com/random_joke';
 const jokeForm = document.getElementById('JokeForm');
 //const commentForm = document.getElementById('commentForm');
 
+// Responsive Burger Menu Handler
+const burgerMenu = document.getElementById('burgerMenu');
+const navMenu = document.getElementById('navMenu');
+
+burgerMenu.addEventListener('click', () => {
+    burgerMenu.classList.toggle('active');
+    navMenu.classList.toggle('active');
+});
+
+document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', () => {
+        burgerMenu.classList.remove('active');
+        navMenu.classList.remove('active');
+    });
+});
+
+
 
 jokeForm.addEventListener('submit', (event) =>{
     event.preventDefault();
 
     addNewJoke(JokeUrl);
 })
-
 
 async function addNewJoke(jokeUrl) {
 
