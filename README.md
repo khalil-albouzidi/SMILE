@@ -6,7 +6,7 @@ A simple web application that fetches and displays random jokes using the Offici
 
 - Fetches a new random joke with a single click
 - Displays both the setup and punchline
-- Clean and modern user interface
+- Clean, responsive and modern user interface
 - Built with vanilla JavaScript (no frameworks)
 
 ## Built With
@@ -26,6 +26,10 @@ git clone https://github.com/yourusername/smile.git
 
 ### Run the project
 
+## Link
+- https://smile-matters-d4f0d2.netlify.app/
+
+## Or
 Open `index.html` in your preferred web browser.
 
 No installation or dependencies are required.
@@ -48,11 +52,9 @@ https://official-joke-api.appspot.com/random_joke
 
 ## Roadmap
 
-- [ ] Responsive design
-- [ ] Loading indicator
 - [ ] Improved error handling
 - [ ] Comment section
-- [ ] Save comments with Local Storage
+- [ ] Save comments
 
 ## License
 
